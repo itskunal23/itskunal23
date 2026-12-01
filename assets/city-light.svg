@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="522" height="533" viewBox="0 0 522 533" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-labelledby="city-title">
 <title id="city-title">itskunal23's repository city: 9 buildings, 164 commits</title>
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe9ff"/><stop offset="1" stop-color="#f6f8fb"/></linearGradient>
-<style>.lbl{font-size:11px;font-weight:600;fill:#1f2328;paint-order:stroke;stroke:#f6f8fb;stroke-width:3px;stroke-linejoin:round}.cnt{font-size:10px;font-weight:500;fill:#59636e}@media (prefers-reduced-motion:reduce){.on,.tw{animation:none}}</style></defs>
+<style>.lbl{font-size:11px;font-weight:600;fill:#1f2328;paint-order:stroke;stroke:#f6f8fb;stroke-width:3px;stroke-linejoin:round}.cnt{font-size:10px;font-weight:500;fill:#59636e}@keyframes fall{from{transform:translateY(-533px)}to{transform:translateY(533px)}}.flake{animation:fall linear infinite}@media (prefers-reduced-motion:reduce){.on,.tw,.flake{animation:none}}</style></defs>
 <rect width="100%" height="100%" rx="12" fill="url(#sky)"/>
 <circle cx="471.6" cy="50" r="26" fill="#ffd866" opacity=".25"/><circle cx="471.6" cy="50" r="15" fill="#ffc83d"/>
 <text x="24" y="34" font-size="18" font-weight="700" fill="#1f2328">itskunal23</text>
 <text x="24" y="54" font-size="12" fill="#59636e">9 repositories · 164 commits</text>
-<polygon points="40,374.4 260.8,484.8 260.8,494.8 40,384.4" fill="#cdd3c6"/>
-<polygon points="481.6,374.4 260.8,484.8 260.8,494.8 481.6,384.4" fill="#aeb3a8"/>
-<polygon points="260.8,264 481.6,374.4 260.8,484.8 40,374.4" fill="#d5dacd"/>
-<polygon points="260.8,272.3 317.8,300.8 260.8,329.3 203.8,300.8" fill="#f2f4ee"/>
-<polygon points="187.2,309.1 244.2,337.6 187.2,366.1 130.2,337.6" fill="#f2f4ee"/>
-<polygon points="334.4,309.1 391.4,337.6 334.4,366.1 277.4,337.6" fill="#f2f4ee"/>
-<polygon points="260.8,345.9 317.8,374.4 260.8,402.9 203.8,374.4" fill="#f2f4ee"/>
-<polygon points="113.6,345.9 170.6,374.4 113.6,402.9 56.6,374.4" fill="#f2f4ee"/>
-<polygon points="408,345.9 465,374.4 408,402.9 351,374.4" fill="#f2f4ee"/>
-<polygon points="187.2,382.7 244.2,411.2 187.2,439.7 130.2,411.2" fill="#f2f4ee"/>
-<polygon points="334.4,382.7 391.4,411.2 334.4,439.7 277.4,411.2" fill="#f2f4ee"/>
-<polygon points="260.8,419.5 317.8,448 260.8,476.5 203.8,448" fill="#f2f4ee"/>
+<polygon points="40,374.4 260.8,484.8 260.8,494.8 40,384.4" fill="#c3cfdc"/>
+<polygon points="481.6,374.4 260.8,484.8 260.8,494.8 481.6,384.4" fill="#a6b0bb"/>
+<polygon points="260.8,264 481.6,374.4 260.8,484.8 40,374.4" fill="#dfe6ee"/>
+<polygon points="260.8,272.3 317.8,300.8 260.8,329.3 203.8,300.8" fill="#f7fafd"/>
+<polygon points="187.2,309.1 244.2,337.6 187.2,366.1 130.2,337.6" fill="#f7fafd"/>
+<polygon points="334.4,309.1 391.4,337.6 334.4,366.1 277.4,337.6" fill="#f7fafd"/>
+<polygon points="260.8,345.9 317.8,374.4 260.8,402.9 203.8,374.4" fill="#f7fafd"/>
+<polygon points="113.6,345.9 170.6,374.4 113.6,402.9 56.6,374.4" fill="#f7fafd"/>
+<polygon points="408,345.9 465,374.4 408,402.9 351,374.4" fill="#f7fafd"/>
+<polygon points="187.2,382.7 244.2,411.2 187.2,439.7 130.2,411.2" fill="#f7fafd"/>
+<polygon points="334.4,382.7 391.4,411.2 334.4,439.7 277.4,411.2" fill="#f7fafd"/>
+<polygon points="260.8,419.5 317.8,448 260.8,476.5 203.8,448" fill="#f7fafd"/>
 <g><title>party-game: 42 commits, JavaScript</title>
 <polygon points="217.1,300.8 260.8,322.7 260.8,150.6 217.1,128.8" fill="#dece53"/>
 <polygon points="260.8,322.7 304.5,300.8 304.5,128.8 260.8,150.6" fill="#a99d3f"/>
 <polygon points="260.8,107 304.5,128.8 260.8,150.6 217.1,128.8" fill="#f5e98c"/>
+<polygon class="snow" points="260.8,109 300.4,128.8 260.8,148.6 221.2,128.8" fill="#ffffff"/>
 <polygon points="226.7,295.6 235.5,300 235.5,294 226.7,289.6" fill="#ffe08a" opacity="0.75"/>
 <polygon points="242.4,303.5 251.2,307.8 251.2,301.8 242.4,297.5" fill="#ffe08a" opacity="0.75"/>
 <polygon points="270.4,307.8 279.2,303.5 279.2,297.5 270.4,301.8" fill="#ffe08a" opacity="0.75"/>
@@ -70,11 +71,21 @@
 <polygon points="242.4,160.5 251.2,164.8 251.2,158.8 242.4,154.5" fill="#ffffff" opacity="0.75"/>
 <polygon points="270.4,164.8 279.2,160.5 279.2,154.5 270.4,158.8" fill="#ffffff" opacity="0.75"/>
 <polygon points="286.1,157 294.9,152.6 294.9,146.6 286.1,151" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="220.6,130.5 225,132.7 222.8,134.9" fill="#ffffff"/>
+<polygon class="snow" points="231.9,136.2 236.3,138.4 234.1,141.7" fill="#ffffff"/>
+<polygon class="snow" points="239,139.7 243.4,141.9 241.2,148.8" fill="#ffffff"/>
+<polygon class="snow" points="247.9,144.2 252.3,146.4 250.1,152.2" fill="#ffffff"/>
+<polygon class="snow" points="254.1,147.3 258.5,149.5 256.3,154.7" fill="#ffffff"/>
+<polygon class="snow" points="264.3,148.9 268.7,146.7 266.5,155.4" fill="#dce6f1"/>
+<polygon class="snow" points="274.1,144 278.4,141.8 276.3,146.5" fill="#dce6f1"/>
+<polygon class="snow" points="285.2,138.5 289.5,136.3 287.3,140.8" fill="#dce6f1"/>
+<polygon class="snow" points="293.4,134.3 297.8,132.1 295.6,137.3" fill="#dce6f1"/>
 </g>
 <g><title>bollywoodclub: 31 commits, CSS</title>
 <polygon points="143.5,337.6 187.2,359.5 187.2,208.6 143.5,186.7" fill="#5e2f8d"/>
 <polygon points="187.2,359.5 230.9,337.6 230.9,186.7 187.2,208.6" fill="#47246b"/>
 <polygon points="187.2,164.9 230.9,186.7 187.2,208.6 143.5,186.7" fill="#9470b8"/>
+<polygon class="snow" points="187.2,167 226.8,186.7 187.2,206.5 147.6,186.7" fill="#ffffff"/>
 <polygon points="153.1,332.4 161.9,336.8 161.9,330.8 153.1,326.4" fill="#ffffff" opacity="0.75"/>
 <polygon points="168.8,340.3 177.6,344.6 177.6,338.6 168.8,334.3" fill="#ffffff" opacity="0.75"/>
 <polygon points="196.8,344.6 205.6,340.3 205.6,334.3 196.8,338.6" fill="#ffffff" opacity="0.75"/>
@@ -119,11 +130,21 @@
 <polygon points="168.8,210.3 177.6,214.6 177.6,208.6 168.8,204.3" fill="#ffffff" opacity="0.75"/>
 <polygon points="196.8,214.6 205.6,210.3 205.6,204.3 196.8,208.6" fill="#ffffff" opacity="0.75"/>
 <polygon points="212.5,206.8 221.3,202.4 221.3,196.4 212.5,200.8" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="147,188.5 151.4,190.7 149.2,196.8" fill="#ffffff"/>
+<polygon class="snow" points="153.4,191.7 157.8,193.9 155.6,197.7" fill="#ffffff"/>
+<polygon class="snow" points="160.5,195.2 164.9,197.4 162.7,200.3" fill="#ffffff"/>
+<polygon class="snow" points="167.2,198.6 171.5,200.8 169.4,204.1" fill="#ffffff"/>
+<polygon class="snow" points="177.9,203.9 182.3,206.1 180.1,209.6" fill="#ffffff"/>
+<polygon class="snow" points="190.7,206.8 195.1,204.6 192.9,211.4" fill="#dce6f1"/>
+<polygon class="snow" points="201.6,201.4 205.9,199.2 203.7,206.5" fill="#dce6f1"/>
+<polygon class="snow" points="210.7,196.8 215.1,194.6 212.9,203.7" fill="#dce6f1"/>
+<polygon class="snow" points="221.4,191.5 225.8,189.3 223.6,197.8" fill="#dce6f1"/>
 </g>
 <g><title>DineSmart: 26 commits, JavaScript</title>
 <polygon points="290.7,337.6 334.4,359.5 334.4,219.4 290.7,197.6" fill="#dece53"/>
 <polygon points="334.4,359.5 378.1,337.6 378.1,197.6 334.4,219.4" fill="#a99d3f"/>
 <polygon points="334.4,175.7 378.1,197.6 334.4,219.4 290.7,197.6" fill="#f5e98c"/>
+<polygon class="snow" points="334.4,177.8 374,197.6 334.4,217.4 294.8,197.6" fill="#ffffff"/>
 <polygon points="300.3,332.4 309.1,336.8 309.1,330.8 300.3,326.4" fill="#ffe08a" opacity="0.75"/>
 <polygon points="316,340.3 324.8,344.6 324.8,338.6 316,334.3" fill="#ffe08a" opacity="0.75"/>
 <polygon points="344,344.6 352.8,340.3 352.8,334.3 344,338.6" fill="#ffffff" opacity="0.75"/>
@@ -164,11 +185,20 @@
 <polygon points="316,223.3 324.8,227.6 324.8,221.6 316,217.3" fill="#ffffff" opacity="0.75"/>
 <polygon points="344,227.6 352.8,223.3 352.8,217.3 344,221.6" fill="#ffffff" opacity="0.75"/>
 <polygon points="359.7,219.8 368.5,215.4 368.5,209.4 359.7,213.8" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="294.2,199.3 298.6,201.5 296.4,208.3" fill="#ffffff"/>
+<polygon class="snow" points="303,203.7 307.4,205.9 305.2,208.8" fill="#ffffff"/>
+<polygon class="snow" points="310.1,207.3 314.5,209.5 312.3,215.2" fill="#ffffff"/>
+<polygon class="snow" points="320.5,212.5 324.9,214.7 322.7,221.5" fill="#ffffff"/>
+<polygon class="snow" points="337.9,217.7 342.3,215.5 340.1,223.2" fill="#dce6f1"/>
+<polygon class="snow" points="346.5,213.4 350.8,211.2 348.7,217.4" fill="#dce6f1"/>
+<polygon class="snow" points="355.7,208.8 360,206.6 357.8,213.7" fill="#dce6f1"/>
+<polygon class="snow" points="366.4,203.4 370.8,201.3 368.6,209.7" fill="#dce6f1"/>
 </g>
 <g><title>dont-miss-it: 17 commits, TypeScript</title>
 <polygon points="217.1,374.4 260.8,396.3 260.8,278.8 217.1,257" fill="#2d6eb6"/>
 <polygon points="260.8,396.3 304.5,374.4 304.5,257 260.8,278.8" fill="#22548b"/>
 <polygon points="260.8,235.1 304.5,257 260.8,278.8 217.1,257" fill="#6fa1d7"/>
+<polygon class="snow" points="260.8,237.2 300.4,257 260.8,276.7 221.2,257" fill="#ffffff"/>
 <polygon points="226.7,369.2 235.5,373.6 235.5,367.6 226.7,363.2" fill="#ffffff" opacity="0.75"/>
 <polygon points="242.4,377.1 251.2,381.4 251.2,375.4 242.4,371.1" fill="#ffffff" opacity="0.75"/>
 <polygon points="270.4,381.4 279.2,377.1 279.2,371.1 270.4,375.4" fill="#ffffff" opacity="0.75"/>
@@ -201,11 +231,21 @@
 <polygon points="242.4,286.1 251.2,290.4 251.2,284.4 242.4,280.1" fill="#ffffff" opacity="0.75"/>
 <polygon points="270.4,290.4 279.2,286.1 279.2,280.1 270.4,284.4" fill="#ffffff" opacity="0.75"/>
 <polygon points="286.1,282.6 294.9,278.2 294.9,272.2 286.1,276.6" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="220.6,258.7 225,260.9 222.8,267.5" fill="#ffffff"/>
+<polygon class="snow" points="229.5,263.1 233.8,265.3 231.6,271" fill="#ffffff"/>
+<polygon class="snow" points="236.6,266.7 241,268.9 238.8,272.5" fill="#ffffff"/>
+<polygon class="snow" points="244.9,270.9 249.3,273.1 247.1,277.8" fill="#ffffff"/>
+<polygon class="snow" points="254,275.4 258.4,277.6 256.2,280.8" fill="#ffffff"/>
+<polygon class="snow" points="264.3,277.1 268.7,274.9 266.5,279.3" fill="#dce6f1"/>
+<polygon class="snow" points="272.1,273.2 276.5,271 274.3,278.7" fill="#dce6f1"/>
+<polygon class="snow" points="280.1,269.2 284.4,267 282.3,275.8" fill="#dce6f1"/>
+<polygon class="snow" points="290.9,263.8 295.3,261.6 293.1,268.6" fill="#dce6f1"/>
 </g>
 <g><title>Portfolio: 17 commits, Astro</title>
 <polygon points="69.9,374.4 113.6,396.3 113.6,278.8 69.9,257" fill="#808891"/>
 <polygon points="113.6,396.3 157.3,374.4 157.3,257 113.6,278.8" fill="#61686f"/>
 <polygon points="113.6,235.1 157.3,257 113.6,278.8 69.9,257" fill="#aeb4bb"/>
+<polygon class="snow" points="113.6,237.2 153.2,257 113.6,276.7 74,257" fill="#ffffff"/>
 <polygon points="79.5,369.2 88.3,373.6 88.3,367.6 79.5,363.2" fill="#ffffff" opacity="0.75"/>
 <polygon points="95.2,377.1 104,381.4 104,375.4 95.2,371.1" fill="#ffffff" opacity="0.75"/>
 <polygon points="123.2,381.4 132,377.1 132,371.1 123.2,375.4" fill="#ffffff" opacity="0.75"/>
@@ -238,11 +278,21 @@
 <polygon points="95.2,286.1 104,290.4 104,284.4 95.2,280.1" fill="#ffffff" opacity="0.75"/>
 <polygon points="123.2,290.4 132,286.1 132,280.1 123.2,284.4" fill="#ffe08a" opacity="0.75"/>
 <polygon points="138.9,282.6 147.7,278.2 147.7,272.2 138.9,276.6" fill="#ffe08a" opacity="0.75"/>
+<polygon class="snow" points="73.4,258.7 77.8,260.9 75.6,264.1" fill="#ffffff"/>
+<polygon class="snow" points="84.1,264.1 88.5,266.3 86.3,270.4" fill="#ffffff"/>
+<polygon class="snow" points="93.2,268.6 97.6,270.8 95.4,273.2" fill="#ffffff"/>
+<polygon class="snow" points="103.4,273.7 107.8,275.9 105.6,278" fill="#ffffff"/>
+<polygon class="snow" points="117.1,277.1 121.5,274.9 119.3,282.3" fill="#dce6f1"/>
+<polygon class="snow" points="127.9,271.7 132.2,269.5 130,273.7" fill="#dce6f1"/>
+<polygon class="snow" points="135.3,268 139.6,265.8 137.5,272.3" fill="#dce6f1"/>
+<polygon class="snow" points="141.7,264.8 146.1,262.6 143.9,268.3" fill="#dce6f1"/>
+<polygon class="snow" points="150.3,260.4 154.7,258.3 152.5,265" fill="#dce6f1"/>
 </g>
 <g><title>rolewithai: 17 commits, Python</title>
 <polygon points="364.3,374.4 408,396.3 408,278.8 364.3,257" fill="#316998"/>
 <polygon points="408,396.3 451.7,374.4 451.7,257 408,278.8" fill="#255073"/>
 <polygon points="408,235.1 451.7,257 408,278.8 364.3,257" fill="#729cc0"/>
+<polygon class="snow" points="408,237.2 447.6,257 408,276.7 368.4,257" fill="#ffffff"/>
 <polygon points="373.9,369.2 382.7,373.6 382.7,367.6 373.9,363.2" fill="#ffe08a" opacity="0.75"/>
 <polygon points="389.6,377.1 398.4,381.4 398.4,375.4 389.6,371.1" fill="#ffffff" opacity="0.75"/>
 <polygon points="417.6,381.4 426.4,377.1 426.4,371.1 417.6,375.4" fill="#ffe08a" opacity="0.75"/>
@@ -275,11 +325,21 @@
 <polygon points="389.6,286.1 398.4,290.4 398.4,284.4 389.6,280.1" fill="#ffffff" opacity="0.75"/>
 <polygon points="417.6,290.4 426.4,286.1 426.4,280.1 417.6,284.4" fill="#ffe08a" opacity="0.75"/>
 <polygon points="433.3,282.6 442.1,278.2 442.1,272.2 433.3,276.6" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="367.8,258.7 372.2,260.9 370,264" fill="#ffffff"/>
+<polygon class="snow" points="378.3,263.9 382.6,266.1 380.4,270.7" fill="#ffffff"/>
+<polygon class="snow" points="385,267.3 389.3,269.5 387.2,274.9" fill="#ffffff"/>
+<polygon class="snow" points="391.1,270.4 395.5,272.6 393.3,276.1" fill="#ffffff"/>
+<polygon class="snow" points="398.3,274 402.7,276.2 400.5,279" fill="#ffffff"/>
+<polygon class="snow" points="411.5,277.1 415.9,274.9 413.7,283.9" fill="#dce6f1"/>
+<polygon class="snow" points="420.3,272.7 424.7,270.5 422.5,275.7" fill="#dce6f1"/>
+<polygon class="snow" points="430.5,267.6 434.8,265.4 432.7,271.5" fill="#dce6f1"/>
+<polygon class="snow" points="438.2,263.7 442.6,261.5 440.4,267.9" fill="#dce6f1"/>
 </g>
 <g><title>VTValentine: 8 commits, HTML</title>
 <polygon points="143.5,411.2 187.2,433.1 187.2,345.6 143.5,323.7" fill="#d14623"/>
 <polygon points="187.2,433.1 230.9,411.2 230.9,323.7 187.2,345.6" fill="#9f351b"/>
 <polygon points="187.2,301.9 230.9,323.7 187.2,345.6 143.5,323.7" fill="#eb8267"/>
+<polygon class="snow" points="187.2,304 226.8,323.7 187.2,343.5 147.6,323.7" fill="#ffffff"/>
 <polygon points="153.1,406 161.9,410.4 161.9,404.4 153.1,400" fill="#ffffff" opacity="0.75"/>
 <polygon points="168.8,413.9 177.6,418.2 177.6,412.2 168.8,407.9" fill="#ffffff" opacity="0.75"/>
 <polygon points="196.8,418.2 205.6,413.9 205.6,407.9 196.8,412.2" fill="#ffffff" opacity="0.75"/>
@@ -304,11 +364,20 @@
 <polygon points="168.8,348.9 177.6,353.2 177.6,347.2 168.8,342.9" fill="#ffffff" opacity="0.75"/>
 <polygon points="196.8,353.2 205.6,348.9 205.6,342.9 196.8,347.2" fill="#ffffff" opacity="0.75"/>
 <polygon points="212.5,345.4 221.3,341 221.3,335 212.5,339.4" fill="#ffe08a" opacity="0.75"/>
+<polygon class="snow" points="147,325.5 151.4,327.7 149.2,331.3" fill="#ffffff"/>
+<polygon class="snow" points="154.2,329.1 158.6,331.3 156.4,335.3" fill="#ffffff"/>
+<polygon class="snow" points="165.2,334.6 169.6,336.8 167.4,342.4" fill="#ffffff"/>
+<polygon class="snow" points="173.3,338.6 177.7,340.8 175.5,343.5" fill="#ffffff"/>
+<polygon class="snow" points="190.7,343.8 195.1,341.7 192.9,348.1" fill="#dce6f1"/>
+<polygon class="snow" points="198.8,339.8 203.2,337.6 201,343.4" fill="#dce6f1"/>
+<polygon class="snow" points="206.5,335.9 210.9,333.7 208.7,339" fill="#dce6f1"/>
+<polygon class="snow" points="217.3,330.5 221.7,328.3 219.5,334.9" fill="#dce6f1"/>
 </g>
 <g><title>Job-Market: 5 commits, Python</title>
 <polygon points="290.7,411.2 334.4,433.1 334.4,359.3 290.7,337.4" fill="#316998"/>
 <polygon points="334.4,433.1 378.1,411.2 378.1,337.4 334.4,359.3" fill="#255073"/>
 <polygon points="334.4,315.6 378.1,337.4 334.4,359.3 290.7,337.4" fill="#729cc0"/>
+<polygon class="snow" points="334.4,317.7 374,337.4 334.4,357.2 294.8,337.4" fill="#ffffff"/>
 <polygon points="300.3,406 309.1,410.4 309.1,404.4 300.3,400" fill="#ffffff" opacity="0.75"/>
 <polygon points="316,413.9 324.8,418.2 324.8,412.2 316,407.9" fill="#ffffff" opacity="0.75"/>
 <polygon points="344,418.2 352.8,413.9 352.8,407.9 344,412.2" fill="#ffffff" opacity="0.75"/>
@@ -329,11 +398,21 @@
 <polygon points="316,361.9 324.8,366.2 324.8,360.2 316,355.9" fill="#ffffff" opacity="0.75"/>
 <polygon points="344,366.2 352.8,361.9 352.8,355.9 344,360.2" fill="#ffe08a" opacity="0.75"/>
 <polygon points="359.7,358.4 368.5,354 368.5,348 359.7,352.4" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="294.2,339.2 298.6,341.4 296.4,344.6" fill="#ffffff"/>
+<polygon class="snow" points="300.5,342.4 304.9,344.5 302.7,346.9" fill="#ffffff"/>
+<polygon class="snow" points="310.7,347.4 315,349.6 312.9,352.5" fill="#ffffff"/>
+<polygon class="snow" points="320.2,352.2 324.6,354.4 322.4,357.6" fill="#ffffff"/>
+<polygon class="snow" points="327.8,356 332.1,358.2 329.9,363.1" fill="#ffffff"/>
+<polygon class="snow" points="337.9,357.5 342.3,355.4 340.1,363.3" fill="#dce6f1"/>
+<polygon class="snow" points="348.6,352.2 353,350 350.8,354.9" fill="#dce6f1"/>
+<polygon class="snow" points="358.2,347.4 362.6,345.2 360.4,349.5" fill="#dce6f1"/>
+<polygon class="snow" points="364.5,344.2 368.9,342 366.7,347.2" fill="#dce6f1"/>
 </g>
 <g><title>ReplyRate: 1 commit, HTML</title>
 <polygon points="217.1,448 260.8,469.9 260.8,424.7 217.1,402.9" fill="#d14623"/>
 <polygon points="260.8,469.9 304.5,448 304.5,402.9 260.8,424.7" fill="#9f351b"/>
 <polygon points="260.8,381 304.5,402.9 260.8,424.7 217.1,402.9" fill="#eb8267"/>
+<polygon class="snow" points="260.8,383.1 300.4,402.9 260.8,422.6 221.2,402.9" fill="#ffffff"/>
 <polygon points="226.7,442.8 235.5,447.2 235.5,441.2 226.7,436.8" fill="#ffffff" opacity="0.75"/>
 <polygon points="242.4,450.7 251.2,455 251.2,449 242.4,444.7" fill="#ffe08a" opacity="0.75"/>
 <polygon points="270.4,455 279.2,450.7 279.2,444.7 270.4,449" fill="#ffffff" opacity="0.75"/>
@@ -342,7 +421,52 @@
 <polygon points="242.4,437.7 251.2,442 251.2,436 242.4,431.7" fill="#ffe08a" opacity="0.75"/>
 <polygon points="270.4,442 279.2,437.7 279.2,431.7 270.4,436" fill="#ffffff" opacity="0.75"/>
 <polygon points="286.1,434.2 294.9,429.8 294.9,423.8 286.1,428.2" fill="#ffffff" opacity="0.75"/>
+<polygon class="snow" points="220.6,404.6 225,406.8 222.8,410" fill="#ffffff"/>
+<polygon class="snow" points="228,408.3 232.3,410.5 230.2,414.5" fill="#ffffff"/>
+<polygon class="snow" points="234.6,411.6 239,413.8 236.8,418.3" fill="#ffffff"/>
+<polygon class="snow" points="244.2,416.4 248.5,418.6 246.3,420.5" fill="#ffffff"/>
+<polygon class="snow" points="264.3,423 268.7,420.8 266.5,425.3" fill="#dce6f1"/>
+<polygon class="snow" points="270.6,419.8 275,417.6 272.8,425.8" fill="#dce6f1"/>
+<polygon class="snow" points="277.7,416.2 282.1,414 279.9,419.2" fill="#dce6f1"/>
+<polygon class="snow" points="284.6,412.8 289,410.6 286.8,418.8" fill="#dce6f1"/>
+<polygon class="snow" points="293.1,408.6 297.5,406.4 295.3,415.3" fill="#dce6f1"/>
 </g>
+<circle class="flake" style="animation-duration:16.2s;animation-delay:-4s" cx="49.1" cy="367.9" r="1.3" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:14s;animation-delay:-6.2s" cx="28.6" cy="527.8" r="1.1" fill="#a9bdd4" opacity="0.7"/>
+<circle class="flake" style="animation-duration:9.8s;animation-delay:-5.1s" cx="266" cy="70.6" r="1.9" fill="#a9bdd4" opacity="0.7"/>
+<circle class="flake" style="animation-duration:12.7s;animation-delay:-9.6s" cx="348.9" cy="474.8" r="0.9" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:17.1s;animation-delay:-16.3s" cx="200" cy="165.6" r="1.1" fill="#a9bdd4" opacity="0.9"/>
+<circle class="flake" style="animation-duration:10.4s;animation-delay:-8.5s" cx="26.5" cy="13.5" r="0.9" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:15.6s;animation-delay:-3.5s" cx="413.2" cy="331" r="2" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:13.5s;animation-delay:-11.3s" cx="191.4" cy="77.2" r="1.2" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:17.1s;animation-delay:-0s" cx="82" cy="93" r="1.8" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:9.4s;animation-delay:-2.2s" cx="158.9" cy="502.5" r="1.7" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:14.3s;animation-delay:-9.3s" cx="449.4" cy="154.6" r="1.2" fill="#a9bdd4" opacity="0.9"/>
+<circle class="flake" style="animation-duration:13.4s;animation-delay:-9.5s" cx="475.9" cy="172.6" r="1.1" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:9.7s;animation-delay:-9.2s" cx="147.8" cy="227" r="1.2" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:15.2s;animation-delay:-5.1s" cx="134.7" cy="186" r="1.1" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:15s;animation-delay:-15s" cx="86.4" cy="68.4" r="1.6" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:17s;animation-delay:-6.4s" cx="155.6" cy="393.1" r="0.8" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:15.7s;animation-delay:-9s" cx="401" cy="33.6" r="1.3" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:11.6s;animation-delay:-5.8s" cx="56.6" cy="329.1" r="1.7" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:9.3s;animation-delay:-3.6s" cx="223.3" cy="354.1" r="1.5" fill="#a9bdd4" opacity="0.7"/>
+<circle class="flake" style="animation-duration:16.7s;animation-delay:-4.6s" cx="423.7" cy="405.4" r="1.3" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:17.7s;animation-delay:-12.7s" cx="496.6" cy="66.5" r="1" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:17.6s;animation-delay:-3.7s" cx="12.8" cy="122.6" r="1" fill="#a9bdd4" opacity="0.5"/>
+<circle class="flake" style="animation-duration:9.1s;animation-delay:-3.4s" cx="257.8" cy="83.4" r="2" fill="#a9bdd4" opacity="0.9"/>
+<circle class="flake" style="animation-duration:13.9s;animation-delay:-4.9s" cx="229" cy="84.5" r="1.7" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:10.1s;animation-delay:-5.4s" cx="429.8" cy="448.8" r="2" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:15.5s;animation-delay:-6.1s" cx="102.4" cy="223" r="1.3" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:10.5s;animation-delay:-8.7s" cx="2.4" cy="354.8" r="1.5" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:12.3s;animation-delay:-10s" cx="90.4" cy="504.9" r="2" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:11.6s;animation-delay:-4.9s" cx="73.4" cy="124.3" r="1.8" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:9.6s;animation-delay:-5.2s" cx="284.8" cy="26.7" r="1.5" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:16.6s;animation-delay:-13.5s" cx="443.1" cy="101.5" r="1.5" fill="#a9bdd4" opacity="0.6"/>
+<circle class="flake" style="animation-duration:13.9s;animation-delay:-8.5s" cx="165" cy="508.5" r="1.8" fill="#a9bdd4" opacity="0.7"/>
+<circle class="flake" style="animation-duration:15.2s;animation-delay:-8.2s" cx="434.6" cy="387.3" r="2" fill="#a9bdd4" opacity="0.7"/>
+<circle class="flake" style="animation-duration:12.3s;animation-delay:-6.9s" cx="369" cy="373.6" r="0.9" fill="#a9bdd4" opacity="0.7"/>
+<circle class="flake" style="animation-duration:17.7s;animation-delay:-4.8s" cx="489.8" cy="54" r="2.1" fill="#a9bdd4" opacity="0.8"/>
+<circle class="flake" style="animation-duration:14s;animation-delay:-3.9s" cx="326.8" cy="239.2" r="1.6" fill="#a9bdd4" opacity="0.9"/>
 <text class="lbl" x="260.8" y="112.8" text-anchor="middle">party-game</text>
 <text class="lbl cnt" x="260.8" y="124.8" text-anchor="middle">42 commits</text>
 <text class="lbl" x="187.2" y="170.7" text-anchor="middle">bollywoodclub</text>
