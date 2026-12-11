@@ -9,7 +9,7 @@
 | Project | What it is | Stack |
 |:---|:---|:---|
 | **[LifeOS](https://github.com/itskunal23/LifeOS)** | A life-simulation game | Next.js, TypeScript, Supabase |
-| **[meridio](https://github.com/itskunal23/meridio)** | Web app with auth and a Postgres backend | Next.js, TypeScript, Vercel Postgres |
+| **[meridio](https://github.com/itskunal23/meridio)** | Proof-of-work journal: log what you shipped with evidence and verification levels | React, TypeScript, Node, Postgres |
 | **[Portfolio](https://github.com/itskunal23/Portfolio)** ([live](https://kunal-goenka-portfolio.vercel.app/)) | My personal site and project showcase | Astro, TypeScript, Tailwind |
 | **[RoleWithAI](https://github.com/itskunal23/rolewithai)** | Resume parsing and career dashboard | Python, FastAPI, Next.js |
 | **[Job-Market](https://github.com/itskunal23/Job-Market)** | Ghost-job risk scoring for job listings, with a browser extension | Next.js, Supabase, Gemini |
